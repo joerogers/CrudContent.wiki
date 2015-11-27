@@ -1,6 +1,3 @@
-# BasicCRUDProvider Specs
-
-
 ## URI scheme
 To use this provider your URI must match the following scheme:
 
