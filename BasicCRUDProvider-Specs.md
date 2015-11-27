@@ -1,4 +1,4 @@
-# BasicCRUDProvider Technical Data
+# BasicCRUDProvider Specs
 
 
 ## URI scheme
