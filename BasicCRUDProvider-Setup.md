@@ -1,0 +1,3 @@
+The provider is best for relatively straight forward database operations where each transaction is working on a single table. Views may be used, but the appropriate triggers should be added to manage inserts, updates and/or deletes.
+
+Essentially at a minimum you will need to provide a [SQLiteOpenHelper](http://developer.android.com/reference/android/database/sqlite/SQLiteOpenHelper.html) that instantiates the database and any tables you wish to use with the provider. 
