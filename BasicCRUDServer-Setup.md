@@ -1,4 +1,4 @@
-### Invocation
+## Invocation
 
 To invoke the server, start one of the following builder patterns passing a context and the URI representing the table you wish to act on. 
 
@@ -36,7 +36,7 @@ Note: insert/update only support arrays with a length of one.
 * whereMatchesId(long rowId)
 * whereMatchesSelection(String selection, String... selectionArgs)
 
-### BasicCRUDResultReceiver
+## BasicCRUDResultReceiver
 
 Use this class if you wish to receive the result the database operation. Optionally provide a request id along with the receiver if using the same receiver for multiple requests to identify which request the callback is associated with.
 
