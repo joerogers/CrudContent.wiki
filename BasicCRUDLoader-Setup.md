@@ -27,7 +27,7 @@ The following methods are supported by the builder pattern:
 * initLoader()
 * restartLoader()
 
-See the Java doc for the BasicCRUDLoader class for more details on these methods
+See the Java doc for the BasicCRUDLoader class for more details on these methods. Note: methods taking String... arguments may be passed a String[] or a list of comma separated string values.
 
 ## Callback
 
