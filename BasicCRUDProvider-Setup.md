@@ -57,6 +57,9 @@ To override a specific table for update:
 
 [Conflict Algorithm Types](https://github.com/joerogers/CrudContent/wiki/BasicCRUDProvider-Specs#conflict-algorithms)
 
-## More information
+## Accessing Provider
+
+See the following link explaining the URI scheme, conflict algorithms, transaction types, etc for utilizing the
+provider:
 
 [Full Technical Specification](https://github.com/joerogers/CrudContent/wiki/BasicCRUDProvider-Specs)
