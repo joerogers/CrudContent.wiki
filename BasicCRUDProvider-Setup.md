@@ -32,4 +32,27 @@ The provider doesn't specify the actual database structure. Instead you provide 
 
 ## Provide conflict algorithms (Optional)
 
+By default the provider uses the CONFLICT_REPLACE algorithm for all tables during both insert, and update operations.
+
+The table the is being inserted or updated will be passed. You my provide the same algorithm for all tables, for selected tables, etc. There is a separate method for insert and update to provide the most flexibility.
+
+To override all tables for insert use this example:
+
+    @Override
+    protected int getInsertConflictAlgorithm(@NonNull String table) {
+        return CONFLICT_IGNORE;
+    }
+
+To override a specific table for update:
+
+    @Override
+    protected int getUpdateConflictAlgorithm(@NonNull String table) {
+        switch (table) {
+            case TABLE1:
+                return CONFLICT_IGNORE;
+            default:
+                return CONFLICT_ROLLBACK;
+        }
+    }
+
 [Full Technical Specification](https://github.com/joerogers/CrudContent/wiki/BasicCRUDProvider-Specs)
