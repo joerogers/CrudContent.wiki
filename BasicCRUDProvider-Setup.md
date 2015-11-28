@@ -12,7 +12,8 @@ Provide the authority as specified in the Android manifest and do any custom con
 
 #### Constructor example
 
-    /* package */ static final String AUTHORITY = BuildConfig.APPLICATION_ID + ".provider.SampleProvider";
+    /* package */ static final String AUTHORITY = BuildConfig.APPLICATION_ID 
+                                               + ".provider.SampleProvider";
 
     public SampleProvider() {
         super(AUTHORITY);
