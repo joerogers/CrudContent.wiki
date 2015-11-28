@@ -55,4 +55,8 @@ To override a specific table for update:
         }
     }
 
+[Conflict Algorithm Types](https://github.com/joerogers/CrudContent/wiki/BasicCRUDProvider-Specs#conflict-algorithms)
+
+## More information
+
 [Full Technical Specification](https://github.com/joerogers/CrudContent/wiki/BasicCRUDProvider-Specs)
