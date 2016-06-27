@@ -2,14 +2,15 @@
 
 To create an instantiate the loader just follow this builder pattern in the Activity.onCreate() or Fragment.onActivityCreated() method.
 
-    BasicCRUDLoader.newInstance(getContext(), getLoaderManager())
-            .forUri(CityContract.URI)
-            .selectColumns(CityAdapter.PROJECTION)
-            .orderBy(orderByClause)
-            .callback(new LoaderCallback())
-            .loaderId(LoaderIds.CITY_LOADER)
-            .initLoader();
-
+```java
+BasicCRUDLoader.newInstance(getContext(), getLoaderManager())
+        .forUri(CityContract.URI)
+        .selectColumns(CityAdapter.PROJECTION)
+        .orderBy(orderByClause)
+        .callback(new LoaderCallback())
+        .loaderId(LoaderIds.CITY_LOADER)
+        .initLoader();
+```
 
 If you also need to modify the query, you may also use restartLoader() instead as needed.
 
