@@ -4,31 +4,35 @@ Provide the authority as specified in the Android manifest and do any custom con
 
 #### Manifest example
 
-    <provider
-        android:name=".provider.SampleProvider"
-        android:authorities="${applicationId}.provider.SampleProvider"
-        android:enabled="true"
-        android:exported="false"/>
-
+```xml
+<provider
+    android:name=".provider.SampleProvider"
+    android:authorities="${applicationId}.provider.SampleProvider"
+    android:enabled="true"
+    android:exported="false"/>
+```
 #### Constructor example
 
-    /* package */ static final String AUTHORITY = BuildConfig.APPLICATION_ID 
-                                               + ".provider.SampleProvider";
+```java
+/* package */ static final String AUTHORITY = BuildConfig.APPLICATION_ID 
+                                            + ".provider.SampleProvider";
 
-    public SampleProvider() {
-        super(AUTHORITY);
-    }
-
+public SampleProvider() {
+    super(AUTHORITY);
+}
+```
 
 ## Provide SQLiteOpenHelper
 
 The provider doesn't specify the actual database structure. Instead you provide that via a [SQLiteOpenHelper](http://developer.android.com/reference/android/database/sqlite/SQLiteOpenHelper.html) to instantiate the database and any tables you wish to use with the provider.
 
-    @NonNull
-    @Override
-    protected SQLiteOpenHelper getDbHelper() {
-        return new DBHelper(getContext());
-    }
+```java
+@NonNull
+@Override
+protected SQLiteOpenHelper getDbHelper() {
+    return new DBHelper(getContext());
+}
+```
 
 ## Provide conflict algorithms (Optional)
 
@@ -38,22 +42,26 @@ The table the is being inserted or updated will be passed. You my provide the sa
 
 To override all tables for insert use this example:
 
-    @Override
-    protected int getInsertConflictAlgorithm(@NonNull String table) {
-        return CONFLICT_IGNORE;
-    }
+```java
+@Override
+protected int getInsertConflictAlgorithm(@NonNull String table) {
+    return CONFLICT_IGNORE;
+}
+```
 
 To override a specific table for update:
 
-    @Override
-    protected int getUpdateConflictAlgorithm(@NonNull String table) {
-        switch (table) {
-            case TABLE1:
-                return CONFLICT_IGNORE;
-            default:
-                return CONFLICT_ROLLBACK;
-        }
+```java
+@Override
+protected int getUpdateConflictAlgorithm(@NonNull String table) {
+    switch (table) {
+        case TABLE1:
+            return CONFLICT_IGNORE;
+        default:
+            return CONFLICT_ROLLBACK;
     }
+}
+```
 
 [Conflict Algorithm Types](https://github.com/joerogers/CrudContent/wiki/BasicCRUDProvider-Specs#conflict-algorithms)
 
