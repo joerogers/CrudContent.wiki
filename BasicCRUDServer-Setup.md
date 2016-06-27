@@ -9,10 +9,12 @@ To invoke the server, start one of the following builder patterns passing a cont
 
 For example to insert a row, you may have something that looks like:
 
-    BasicCRUDIntentService
-       .performInsert(this, CityContract.URI)
-       .usingValues(cityValues)
-       .start();
+```java
+BasicCRUDIntentService
+   .performInsert(this, CityContract.URI)
+   .usingValues(cityValues)
+   .start();
+```
 
 The builder will validate various inputs as being compatible with the operation you request.
 
