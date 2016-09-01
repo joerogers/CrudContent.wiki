@@ -32,6 +32,6 @@ See the Java doc for the BasicCRUDLoader class for more details on these methods
 
 ## Callback
 
-When a loader is created, an implementation of the BasicCRUDLoader.Callback interface must be provided to the loader. The **onCursorLoaded(int loaderId, Cursor)** method will be called whenever a new cursor is created by the loader. Like the standard CursorLoader, you should not close the cursor as it is managed by the loader. When the loader is destroyed, "null" will be based as the cursor to indicate that all references to the cursor should be freed.
+When a loader is created, an implementation of the BasicCRUDLoader.Callback interface must be provided to the loader. The **onCursorLoaded(int loaderId, Cursor)** method will be called whenever a new cursor is created by the loader. Like the standard CursorLoader, you should not close the cursor as it is managed by the loader and will be closed automatically. When the loader is destroyed, "null" will be passed as the cursor to indicate that all references to the cursor should be freed.
 
 If you are using an CursorAdapter, it is recommended you call [swapCursor](http://developer.android.com/reference/android/widget/CursorAdapter.html#swapCursor(android.database.Cursor)) when the callback is called passing the new cursor value (including null).
