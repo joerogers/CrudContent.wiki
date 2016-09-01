@@ -16,17 +16,20 @@ If you also need to modify the query, you may also use restartLoader() instead a
 
 The following methods are supported by the builder pattern:
 
+Required: 
 * forUri(URI uri)
+* callback(BasicCRUDLoader.Callback)
+* initLoader() or
+* restartLoader()
+
+Optional:
+* loaderId(int id) (defaults to 1 if not provided)
 * selectColumns(String... columns)
 * distinct()
 * whereMatchesId(long rowId)
 * whereMatchesSelection(String selection, String... selectionArgs)
-* callback(BasicCRUDLoader.Callback)
-* loaderId(int id)
 * orderBy(String orderByClause)
 * limit(String limitClause)
-* initLoader()
-* restartLoader()
 
 See the Java doc for the BasicCRUDLoader class for more details on these methods. Note: methods taking String... arguments may be passed a String[] or a list of comma separated string values.
 
