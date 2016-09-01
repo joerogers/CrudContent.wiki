@@ -18,7 +18,7 @@ The context will be used to fetch the application context so the task will not r
 Optionally save a reference to the task if you desire to cancel an operation. It is designed to call and forget allowing the operation to complete independently of the caller.
 
 
-### Providing values
+### Providing values via usingValues()
 
 You may provide a single ContentValues object to insert a single row, or a ContentValues[] to perform a bulk insert operation.
 
