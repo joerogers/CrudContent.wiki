@@ -10,4 +10,4 @@ The library consists of the following components:
 * **[BasicCRUDLoader](https://github.com/joerogers/CrudContent/wiki/BasicCRUDLoader-Setup)**: A wrapper around creating a CursorLoader and the associated LoaderCallbacks that allows you to focus on forming the query you want to run, not the boilerplate code to make it happen.
 * **[BasicCRUDInsertTask](https://github.com/joerogers/CrudContent/wiki/BasicCRUDInsertTask-Setup)**:
 * **[BasicCRUDUpdateTask](https://github.com/joerogers/CrudContent/wiki/BasicCRUDServer-Setup)**:
-* **[BasicCRUDDeleteTask](https://github.com/joerogers/CrudContent/wiki/BasicCRUDServer-Setup)**: Tasks for moving insert, update and delete operations off the main UI thread. Each task will optionally will send a local broadcast of the results.
+* **[BasicCRUDDeleteTask](https://github.com/joerogers/CrudContent/wiki/BasicCRUDServer-Setup)**: Optional tasks for moving insert, update and delete operations off the main UI thread. 
