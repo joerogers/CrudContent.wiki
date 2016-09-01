@@ -6,8 +6,8 @@ What this library does is tries to eliminate as much boilerplate code from these
 
 The library consists of the following components:
 
-* **[BasicCRUDProvider](https://github.com/joerogers/CrudContent/wiki/BasicCRUDProvider-Setup)**: A content wrapper that provides insert, bulk insert, update, delete and query operations. Essentially you provide a URI following a specific pattern, a SQLiteOpenHelper to access the database and optionally the insert and/or update conflict algorithms you wish to use for your data.
-* **[BasicCRUDLoader](https://github.com/joerogers/CrudContent/wiki/BasicCRUDLoader-Setup)**: A wrapper around creating a CursorLoader and the associated LoaderCallbacks that allows you to focus on forming the query you want to run, not the boilerplate code to make it happen.
+* **[BasicCRUDProvider](https://github.com/joerogers/CrudContent/wiki/BasicCRUDProvider)**: A content wrapper that provides insert, bulk insert, update, delete and query operations. Essentially you provide a URI following a specific pattern, a SQLiteOpenHelper to access the database and optionally the insert and/or update conflict algorithms you wish to use for your data.
+* **[BasicCRUDLoader](https://github.com/joerogers/CrudContent/wiki/BasicCRUDLoader)**: A wrapper around creating a CursorLoader and the associated LoaderCallbacks that allows you to focus on forming the query you want to run, not the boilerplate code to make it happen.
 * **[BasicCRUDInsertTask](https://github.com/joerogers/CrudContent/wiki/BasicCRUDInsertTask)**:
 * **[BasicCRUDUpdateTask](https://github.com/joerogers/CrudContent/wiki/BasicCRUDUpdateTask)**:
-* **[BasicCRUDDeleteTask](https://github.com/joerogers/CrudContent/wiki/BasicCRUDServer-Setup)**: Optional tasks for moving insert, update and delete operations off the main UI thread. 
+* **[BasicCRUDDeleteTask](https://github.com/joerogers/CrudContent/wiki/BasicCRUDDeleteTask)**: Optional tasks for moving insert, update and delete operations off the main UI thread. 
